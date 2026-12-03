@@ -1,0 +1,54 @@
+[style] {
+	.demo-panel {
+		width: 400;
+		margin: 10;
+		padding: 10;
+		bg-color: #333333;
+	}
+
+	.demo-item {
+		width: 40;
+		margin: 5;
+		padding: 5;
+		bg-color: #666666;
+		align: center;
+	}
+
+	.demo-label {
+		font-size: 40;
+		color: #ffffff;
+		margin: 5;
+	}
+}
+
+[box direction=column font="/engine/editor/fonts/JetBrainsMono-Regular.ttf" font-size=25] {
+	[box .demo-label] { Align-Items Showcase }
+
+	[box .demo-label] { start - Items aligned to the start of the cross axis }
+	[box .demo-panel direction=row align-items=start] {
+		[box .demo-item height=40] { 1 }
+		[box .demo-item height=60] { 2 }
+		[box .demo-item height=50] { 3 }
+	}
+
+	[box .demo-label] { center - Items centered on the cross axis }
+	[box .demo-panel direction=row align-items=center] {
+		[box .demo-item height=40] { 1 }
+		[box .demo-item height=60] { 2 }
+		[box .demo-item height=50] { 3 }
+	}
+
+	[box .demo-label] { end - Items aligned to the end of the cross axis }
+	[box .demo-panel direction=row align-items=end] {
+		[box .demo-item height=40] { 1 }
+		[box .demo-item height=60] { 2 }
+		[box .demo-item height=50] { 3 }
+	}
+
+	[box .demo-label] { stretch - Items stretched to fill the cross axis }
+	[box .demo-panel direction=row align-items=stretch] {
+		[box .demo-item height=40] { 1 }
+		[box .demo-item height=60] { 2 }
+		[box .demo-item height=50] { 3 }
+	}
+}

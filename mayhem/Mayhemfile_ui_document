@@ -1,0 +1,10 @@
+project: savantenvs/LumixEngine
+target: ui-document
+
+cmds:
+  - cmd: /mayhem/mayhem/out/ui_document_fuzzer
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ui-document/testsuite

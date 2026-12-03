@@ -1,0 +1,10 @@
+project: savantenvs/LumixEngine
+target: evox-fmt
+
+cmds:
+  - cmd: /mayhem/mayhem/out/evox_fmt_fuzzer
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/evox-fmt/testsuite

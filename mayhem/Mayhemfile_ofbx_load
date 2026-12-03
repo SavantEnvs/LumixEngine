@@ -1,0 +1,12 @@
+project: savantenvs/LumixEngine
+target: ofbx-load
+
+cmds:
+  - cmd: /mayhem/mayhem/out/ofbx_load_fuzzer
+    libfuzzer: true
+    timeout: 5
+    # The FBX seeds are up to 27676 bytes (cone.fbx); raise libFuzzer's 8192-byte default so they load whole.
+    max_length: 65536
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ofbx-load/testsuite

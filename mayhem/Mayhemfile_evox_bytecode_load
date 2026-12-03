@@ -1,0 +1,12 @@
+project: savantenvs/LumixEngine
+target: evox-bytecode-load
+
+cmds:
+  - cmd: /mayhem/mayhem/out/evox_bytecode_load_fuzzer
+    libfuzzer: true
+    timeout: 5
+    # The bytecode seeds are up to 21698 bytes (14.bc); raise libFuzzer's 8192-byte default so they load whole.
+    max_length: 65536
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/evox-bytecode-load/testsuite

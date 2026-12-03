@@ -1,0 +1,41 @@
+// Marsaglia's simple pseudo-random number generator.
+// This follows Lumix::RandomGenerator in core/math.cpp.
+
+import "std:random" as entropy
+
+// The generator starts from a different state on every run (std:random.seedEntropy: non-zero, differs per run).
+// Call seed(a, b) for a reproducible sequence.
+var u : u32 = entropy.seedEntropy();
+var v : u32 = entropy.seedEntropy();
+
+fn seed(a : u32, b : u32) : void {
+	if a != 0 {
+		u = a;
+	}
+	if b != 0 {
+		v = b;
+	}
+}
+
+// Re-seeds the generator from engine entropy, e.g. after a reproducible seed(a, b) section.
+fn randomize() : void {
+	seed(entropy.seedEntropy(), entropy.seedEntropy());
+}
+
+fn rand() : u32 {
+	u = 36969 * (u & 0xFFFF) + (u >> 16);
+	v = 18000 * (v & 0xFFFF) + (v >> 16);
+	return (u << 16) + v;
+}
+
+fn randRange(from : u32, to : u32) : u32 {
+	return from + rand() % (to - from + 1);
+}
+
+fn randFloat() : f32 {
+	return (rand() as f32) * 2.328306436996595e-10;
+}
+
+fn randFloatRange(from : f32, to : f32) : f32 {
+	return from + (to - from) * randFloat();
+}

@@ -1,0 +1,6 @@
+cube meshes=1 geometries=1 anim_stacks=0 vertices=24 normals=24 triangles=12 possum=0.0
+sphere meshes=1 geometries=1 anim_stacks=0 vertices=3840 normals=3840 triangles=1280 possum=0.0
+torus meshes=1 geometries=1 anim_stacks=0 vertices=2304 normals=2304 triangles=1152 possum=0.0
+monkey meshes=1 geometries=1 anim_stacks=0 vertices=1968 normals=1968 triangles=968 possum=-499.6
+xyz meshes=3 geometries=3 anim_stacks=0 vertices=144 normals=144 triangles=66 possum=-1752.0
+cone meshes=1 geometries=1 anim_stacks=0 vertices=128 normals=128 triangles=62 possum=-64.0

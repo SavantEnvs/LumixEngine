@@ -1,0 +1,63 @@
+[style] {
+	.demo-panel {
+		width: 400;
+		height: 70;
+		margin: 10;
+		padding: 10;
+		bg-color: #333333;
+	}
+
+	.demo-item {
+		width: 40;
+		height: 40;
+		margin: 5;
+		padding: 5;
+		bg-color: #666666;
+		align: center;
+	}
+
+	.demo-label {
+		font-size: 40;
+		color: #ffffff;
+		margin: 5;
+	}
+}
+
+[box direction=column font="/engine/editor/fonts/JetBrainsMono-Regular.ttf" font-size=30] {
+	[box .demo-label] { Justify-Content Showcase }
+
+	[box .demo-label] { start - Items aligned to the start of the container }
+	[box .demo-panel direction=row justify-content=start] {
+		[box .demo-item] { 1 }
+		[box .demo-item] { 2 }
+		[box .demo-item] { 3 }
+	}
+
+	[box .demo-label] { center - Items centered as a group }
+	[box .demo-panel direction=row justify-content=center] {
+		[box .demo-item] { 1 }
+		[box .demo-item] { 2 }
+		[box .demo-item] { 3 }
+	}
+
+	[box .demo-label] { end - Items aligned to the end of the container }
+	[box .demo-panel direction=row justify-content=end] {
+		[box .demo-item] { 1 }
+		[box .demo-item] { 2 }
+		[box .demo-item] { 3 }
+	}
+
+	[box .demo-label] { space-between - Equal space between items, first at start, last at end }
+	[box .demo-panel direction=row justify-content=space-between] {
+		[box .demo-item] { 1 }
+		[box .demo-item] { 2 }
+		[box .demo-item] { 3 }
+	}
+
+	[box .demo-label] { space-around - Equal space around each item }
+	[box .demo-panel direction=row justify-content=space-around] {
+		[box .demo-item] { 1 }
+		[box .demo-item] { 2 }
+		[box .demo-item] { 3 }
+	}
+}

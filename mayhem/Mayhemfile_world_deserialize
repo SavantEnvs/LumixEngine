@@ -1,0 +1,10 @@
+project: savantenvs/LumixEngine
+target: world-deserialize
+
+cmds:
+  - cmd: /mayhem/mayhem/out/world_deserialize_fuzzer
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/world-deserialize/testsuite
